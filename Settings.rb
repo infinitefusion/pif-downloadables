@@ -2,7 +2,7 @@
 module Settings
   LATEST_GAME_RELEASE = "6.8.0"
 
-  SHINY_POKEMON_CHANCE = 16
+  SHINY_POKEMON_CHANCE = 64 #16
   SNOW_DAY = true
   MEW_OW_ENCOUNTER_CHANCE = 100
   EXPERIMENTAL_FEATURES = false
@@ -19,8 +19,8 @@ module Settings
   }
 
   STARTUP_MESSAGES = "Pokémon Infinite Fusion 2 is now available! Download it from the game's Discord!" #Legacy starting PIF1 6.8
-  STARTUP_MESSAGES_KANTO = "Happy holidays!"
-  STARTUP_MESSAGES_HOENN = "Happy holidays!"
+  STARTUP_MESSAGES_KANTO = "Happy holidays! Shiny Pokémon chances are slightly boosted today!"
+  STARTUP_MESSAGES_HOENN = "Happy holidays! Shiny Pokémon chances are slightly boosted today!"
  # STARTUP_MESSAGES_HOENN = "Pokémon Infinite Fusion 2 is still in development. Make sure to restart the game once in a while if you experience any lag."
   
   MAIN_MENU_LINKS = {

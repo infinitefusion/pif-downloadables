@@ -19,8 +19,8 @@ module Settings
   }
 
   STARTUP_MESSAGES = "Pokémon Infinite Fusion 2 is now available! Download it from the game's Discord!" #Legacy starting PIF1 6.8
-  STARTUP_MESSAGES_KANTO = "The game's Discord just reached 1,000,000 members. Come celebrate!"
-  STARTUP_MESSAGES_HOENN = "The game's Discord just reached 1,000,000 members. Come celebrate!"
+  STARTUP_MESSAGES_KANTO = "Happy holidays!"
+  STARTUP_MESSAGES_HOENN = "Happy holidays!"
  # STARTUP_MESSAGES_HOENN = "Pokémon Infinite Fusion 2 is still in development. Make sure to restart the game once in a while if you experience any lag."
   
   MAIN_MENU_LINKS = {
